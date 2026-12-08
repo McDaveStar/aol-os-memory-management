@@ -8,6 +8,9 @@ Proyek ini menganalisis bagaimana komponen sistem operasi mengelola beban kerja 
 Sesuai fokus riset **Memory Management**, eksperimen ini membedah interaksi antara *virtual memory* host (CPU RAM), *page-locked (pinned) memory*, transfer DMA melalui bus PCIe, serta manajemen alokasi dan fragmentasi VRAM pada *CUDA Caching Allocator*.
 
 ## OS & Hardware Architecture Mapping
+
+![OS-CUDA Memory Architecture](OS & GPU Memory Management Architecture.png)
+
 1. **User Space (Python / PyTorch):** Menjalankan proses pelatihan, mengelola *tensor*, dan memanggil API *CUDA Runtime*.
 2. **Runtime & Driver Layer (CUDA Runtime + NVIDIA Driver):** Menerjemahkan alokasi memori GPU menjadi blok VRAM fisik dan mengatur *CUDA Streams*.
 3. **OS Kernel (Linux):**
