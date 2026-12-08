@@ -9,7 +9,7 @@ Sesuai fokus riset **Memory Management**, eksperimen ini membedah interaksi anta
 
 ## OS & Hardware Architecture Mapping
 
-![OS-CUDA Memory Architecture](./os_cuda_architecture.png.png)
+![OS-CUDA Memory Architecture](./os_cuda_architecture.png)
 
 1. **User Space (Python / PyTorch):** Menjalankan proses pelatihan, mengelola *tensor*, dan memanggil API *CUDA Runtime*.
 2. **Runtime & Driver Layer (CUDA Runtime + NVIDIA Driver):** Menerjemahkan alokasi memori GPU menjadi blok VRAM fisik dan mengatur *CUDA Streams*.
